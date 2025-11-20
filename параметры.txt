@@ -1,0 +1,9 @@
+1 - L = 0.126, Kr=0, phi=0
+2 - L = 0.5, Kr=0, phi=0
+3 - L = 0.126, Kr=defaulf*10, phi=0
+4 - L = 0.5, Kr=default*10, phi=0
+5 - L = 0.126, Kr=0 phi=np.pi/3
+6 - L = 0.5, Kr=0, phi=np.pi/3,
+7 - L = 0.126, Kr=defaulf*10, phi=np.pi/3
+8 - L = 0.5, Kr=defaulf*10, phi=np.pi/3,
+9 - L = 0.5, Kr=defaulf*10, phi=np.pi/3, g*=10

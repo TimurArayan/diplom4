@@ -1,0 +1,35 @@
+\babel@toc {russian}{}\relax 
+\contentsline {section}{\numberline {1}Модель уравнений и переход к характеристикам}{3}{section.1}%
+\contentsline {subsection}{\numberline {1.1}Исходная система}{3}{subsection.1.1}%
+\contentsline {subsection}{\numberline {1.2}Линейизация и волновая скорость}{3}{subsection.1.2}%
+\contentsline {subsection}{\numberline {1.3}Характеристические переменные}{3}{subsection.1.3}%
+\contentsline {subsection}{\numberline {1.4}Влияние правой части (источников)}{4}{subsection.1.4}%
+\contentsline {paragraph}{Практический смысл.}{4}{section*.2}%
+\contentsline {section}{\numberline {2}Метод характеристик (MoC)}{5}{section.2}%
+\contentsline {subsection}{\numberline {2.1}Идея и схема}{5}{subsection.2.1}%
+\contentsline {subsection}{\numberline {2.2}Учет источников в MoC}{5}{subsection.2.2}%
+\contentsline {subsection}{\numberline {2.3}Практическая реализация (важные детали)}{5}{subsection.2.3}%
+\contentsline {subsection}{\numberline {2.4}Плюсы/минусы MoC (практическая заметка)}{6}{subsection.2.4}%
+\contentsline {section}{\numberline {3}Semi-Lagrangian Finite-Volume (SLFV)}{7}{section.3}%
+\contentsline {subsection}{\numberline {3.1}Идея}{7}{subsection.3.1}%
+\contentsline {subsection}{\numberline {3.2}Шаги алгоритма (практическая последовательность)}{7}{subsection.3.2}%
+\contentsline {subsection}{\numberline {3.3}Учет источников}{7}{subsection.3.3}%
+\contentsline {subsection}{\numberline {3.4}Реализация — ключевые моменты}{7}{subsection.3.4}%
+\contentsline {subsection}{\numberline {3.5}Плюсы/минусы SLFV}{8}{subsection.3.5}%
+\contentsline {section}{\numberline {4}ELLAM (интегральный Lagrangian метод)}{9}{section.4}%
+\contentsline {subsection}{\numberline {4.1}Идея}{9}{subsection.4.1}%
+\contentsline {subsection}{\numberline {4.2}Ключевые шаги (практика)}{9}{subsection.4.2}%
+\contentsline {subsection}{\numberline {4.3}Вычисление источников}{9}{subsection.4.3}%
+\contentsline {subsection}{\numberline {4.4}Реконструкция узловых значений}{10}{subsection.4.4}%
+\contentsline {subsection}{\numberline {4.5}Практические советы и устойчивость}{10}{subsection.4.5}%
+\contentsline {section}{\numberline {5}Сравнение MoC, SLFV, ELLAM — практический чеклист для реализации}{11}{section.5}%
+\contentsline {subsection}{\numberline {5.1}Что переносится}{11}{subsection.5.1}%
+\contentsline {subsection}{\numberline {5.2}Источники (трение, гравитация)}{11}{subsection.5.2}%
+\contentsline {subsection}{\numberline {5.3}Реконструкция узлов}{11}{subsection.5.3}%
+\contentsline {subsection}{\numberline {5.4}Прикладные рекомендации}{11}{subsection.5.4}%
+\contentsline {section}{\numberline {6}Псевдокод — важные фрагменты}{12}{section.6}%
+\contentsline {subsection}{\numberline {6.1}RK2 backtrack (использовать везде)}{12}{subsection.6.1}%
+\contentsline {subsection}{\numberline {6.2}ELLAM — пространственно-временная квадратура (односложная схема)}{12}{subsection.6.2}%
+\contentsline {section}{\numberline {7}Численные замечания и частые ошибки}{13}{section.7}%
+\contentsline {section}{\numberline {8}Короткая шпаргалка по реализации (порядок действий в коде)}{14}{section.8}%
+\contentsline {section}{\numberline {9}Заключение}{14}{section.9}%
